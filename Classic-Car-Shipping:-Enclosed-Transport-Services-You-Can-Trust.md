@@ -22,7 +22,7 @@
 <p><img src="https://jpcdn.it/img/small/c528ac7bc3af953f214a9895e4c6f375.jpg" border="0" alt="" width="500" height="282" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p></p>
 <h2 dir="ltr"><strong>Peace of Mind, Mile After Mile</strong></h2>
-<p dir="ltr"><span>Choosing a trustworthy company to transport your classic car or vintage motorcycle isn&rsquo;t just about logistics. It&rsquo;s about peace of mind. You are handing off something irreplaceable, and you deserve to feel confident about that decision.</span></p>
+<p dir="ltr"><span>Choosing a trustworthy company for classic car or vintage motorcycle shipping services isn’t just about logistics. It’s about peace of mind. You are handing off something irreplaceable, and you deserve to feel confident about that decision.</span></p>
 <p dir="ltr">At <a href="https://transportvibe.com/services/classic-vehicle-shipping/"><strong>TransportVibe</strong></a>, we make that confidence easier to come by. We connect you with carriers who understand the care your vehicle needs because we understand what your car means to you. Every company listed on our platform is screened for licensing, insurance compliance, and customer satisfaction. From coast to coast, whether you are moving, selling, or showing off your ride at a car event, TransportVibe is your guide to secure, senior-friendly, and classic-car-approved shipping solutions.</p>
 <p dir="ltr">Click here to learn our expert guide, compare prices, and read real reviews to find a transport service that respects your vehicle value. Learn more about the transportVibe services.&nbsp;</p>
 <h2 dir="ltr"><strong>FAQs</strong></h2>
